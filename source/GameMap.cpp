@@ -77,7 +77,7 @@ void GameMap::CreateRoom(const Room& room)
 
 
 
-GameMap::GameMap(string name): GameObject(name), m_TileMap(this)
+GameMap::GameMap(const string& name): GameObject(name), m_TileMap(this)
 {
 	m_Map.fill(META_TILE::Type::Wall);
 	CreateRoom({{-2,-2},{5,5}});

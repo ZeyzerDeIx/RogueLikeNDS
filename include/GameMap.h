@@ -19,7 +19,7 @@ public:
 	[[nodiscard]] Vector2i GetLastOffset() const { return m_LastOffset; }
 
 private:
-	std::array<META_TILE::Type, GAME_MAP::SIZE_W * GAME_MAP::SIZE_H> m_Map;
+	std::array<META_TILE::Type, GAME_MAP::SIZE_W * GAME_MAP::SIZE_H> m_Map{};
 	TileMap m_TileMap;
 
 	Vector2i m_LastOffset = {0,0};
@@ -29,7 +29,7 @@ private:
 	void CollapseTile(const Vector2i& tileCoordinate);
 	void CreateRoom(const Room& room);
 
-	GameMap(std::string name);
+	GameMap(const std::string& name);
 
 	friend class GameObject;
 };
