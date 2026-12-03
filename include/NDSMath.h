@@ -2,10 +2,6 @@
 
 #include <iostream>
 
-#include <concepts>
-#include <cmath>
-#include <compare>
-
 template <typename T>
 struct Vector2
 {

@@ -53,13 +53,12 @@ bool GameMap::IsCrossable(const Vector2i& tileCoordinate) const
 
 void GameMap::SetTile(const Vector2i& tileCoordinate, META_TILE::Type tileType)
 {
-	Vector2i realCoordinate = tileCoordinate + Vector2i{GAME_MAP::SIZE_W/2,GAME_MAP::SIZE_H/2};
-	if (realCoordinate.x < 0 || realCoordinate.x >= GAME_MAP::SIZE_W ||
-		realCoordinate.y < 0 || realCoordinate.y >= GAME_MAP::SIZE_H)
-	{
+	auto [x, y] = tileCoordinate + GAME_MAP::CENTER_OFFSET;
+	if (x < 0 || x >= GAME_MAP::SIZE_W ||
+		y < 0 || y >= GAME_MAP::SIZE_H)
 		return;
-	}
-	m_Map[realCoordinate.x * GAME_MAP::SIZE_W + realCoordinate.y] = tileType;
+
+	m_Map[x * GAME_MAP::SIZE_W + y] = tileType;
 }
 
 void GameMap::CollapseTile(const Vector2i& tileCoordinate)

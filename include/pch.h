@@ -14,5 +14,4 @@ using ushort = unsigned short;
 #include <filesystem.h>
 #include <queue>
 #include "Constants.h"
-#include "NDSMath.h"
 #include "Debug.h"
