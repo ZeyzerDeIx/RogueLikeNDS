@@ -41,7 +41,7 @@ void TileMap::UpdateAllMetaTiles(Vector2i const& offset)
 
 void TileMap::UpdateTileIfVisible(const Vector2i& worldPos, bool updateNeighbors)
 {
-	Vector2i windowPos = m_GameMap->GetLateOffset();
+	Vector2i windowPos = m_GameMap->GetLastOffset();
 
 	if (worldPos.x >= windowPos.x && worldPos.x < windowPos.x + 16 &&
 		worldPos.y >= windowPos.y && worldPos.y < windowPos.y + 16)

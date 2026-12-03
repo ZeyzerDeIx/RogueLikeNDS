@@ -20,7 +20,7 @@ public:
 
 	void SetChunkGenerated(const Vector2i& chunkCoordinate);
 	void GenerateChunk(const Vector2i& chunkCoordinate);
-	[[nodiscard]] Vector2i GetLateOffset() const;
+	[[nodiscard]] Vector2i GetLastOffset() const { return m_LastOffset; }
 
 private:
 	std::array<META_TILE::Type, GAME_MAP::SIZE_W * GAME_MAP::SIZE_H> m_Map;

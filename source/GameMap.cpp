@@ -134,13 +134,9 @@ void GameMap::GenerateChunk(const Vector2i& chunkCoordinate)
 	SetChunkGenerated(chunkCoordinate);
 }
 
-Vector2i GameMap::GetLateOffset() const
-{
-	return m_LastOffset;
-}
-
 // Function to compute the center of a room
-Vector2i GetRoomCenter(const Room& room) {
+Vector2i GetRoomCenter(const Room& room)
+{
 	return { room.Coordinate.x + room.Size.x / 2, room.Coordinate.y + room.Size.y / 2 };
 }
 
