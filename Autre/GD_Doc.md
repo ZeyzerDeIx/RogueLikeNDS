@@ -4,17 +4,23 @@
 
 
 
-Sommaire :
+#### **Sommaire :**
 
-1.Vision et concept
+##### 
 
-* Pitch
-* Genre
-* DA
+##### 1.Vision et concept
 
-2\. Systèmes de jeu
+* ###### Pitch
+* ###### Genre
+* ###### DA
 
-* 3cs
+
+
+
+
+##### 2\. Systèmes de jeu
+
+* ###### 3cs
 
 &#x09;- Character
 
@@ -22,7 +28,7 @@ Sommaire :
 
 &#x09;- Contrôles
 
-* Environnement
+* ###### Environnement
 
 &#x09;- Fonctionnement général du labyrinthe
 
@@ -32,7 +38,7 @@ Sommaire :
 
 &#x09;- LOD
 
-* Mécaniques
+* ###### Mécaniques
 
 &#x09;- Leviers
 
@@ -44,11 +50,15 @@ Sommaire :
 
 &#x09;- Consommables
 
-* Boucle de jeu
+* ###### Boucle de jeu
 
-3\. Narratif
 
-* Histoire principale
+
+
+
+##### 3\. Narratif
+
+* ###### Histoire principale
 
 &#x09;- La civilisation antique : notre ancienne vie
 
@@ -56,7 +66,7 @@ Sommaire :
 
 &#x09;- Le déclin de l'entité et notre réveil
 
-* Personnages
+* ###### Personnages
 
 &#x09;- Scientifiques
 
