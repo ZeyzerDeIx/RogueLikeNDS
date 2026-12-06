@@ -10,7 +10,7 @@ Proposition :
 
 &#x09;-> sinon un mix, des rapports froids, et parfois des petites notes qui se glissent, comme des posts-it
 
-\-> est-ce qu'on a des indices extradiégétiques (ex : il semblerait qu'en appuyant sur les boutons L et R de nos appareils d'analyse, on puisse activer de l'énergie dans certaines pièces)
+
 
 
 
@@ -22,7 +22,7 @@ Proposition :
 
 Rapport 7a - Cleie
 
-Rem semble encore s'être égaré ; le couloir était supposé mener à la salle au carrelage rouge l'a conduit à celle aux murs vitrés ? Pour l'instant, nous n'y comprenons rien, mais ce genre d'incohérence nous empêche complètement de faire une cartographie fonctionnelle des lieux. C'est comme si certaines des pièces de cet endroit ne répondait pas à la logique de la structure.
+Rem semble encore s'être égaré ; le couloir qui était supposé mener à la salle au carrelage rouge l'a conduit à celle aux murs vitrés ? Pour l'instant, on n'y comprend/ nous n'y comprenons rien, mais ce genre d'incohérence nous empêche complètement de faire une cartographie fonctionnelle des lieux. C'est comme si certaines des pièces de cet endroit ne répondait pas à la logique de la structure.
 
 Je vais demander à Jule de m'aider à faire plus de test et de recherche...
 
@@ -42,7 +42,7 @@ La pièce aux murs vitrés apparaît systématiquement quand 3 couloirs ont déj
 
 On arrive pas à trouver la moindre justification à cette anomalie, mais c'est la manière la plus précise qu'on a de définir l'apparition de cette pièce.
 
-Je vais laisser Jule continuer d'explorer un peu le fonctionnement de cette pièce, je sais qu'il se pose encore quelques questions, notamment sur l'enchaînement des tunnels, mais je vais le laisser prendre la suite de ces rapports. De mon côté, je dois rejoindre Rem à la pièce dans laquelle nous avons établi notre camp, il voulait me montrer quelque chose/
+Je vais laisser Jule continuer d'explorer un peu le fonctionnement de cette pièce, je sais qu'il se pose encore quelques questions, notamment sur l'enchaînement des tunnels, mais je vais le laisser prendre la suite de ces rapports. De mon côté, je dois rejoindre Rem à la pièce dans laquelle nous avons établi notre camp, il voulait me montrer quelque chose.
 
 
 
@@ -152,7 +152,7 @@ Bon, Miyo s'est encore dispersé, il a vu une autre hypothèse à travailler qui
 
 Alors. Après observation, nous avons pu faire un relevé des pièces qui réagissent à l'activation d'appareils électriques - se référer à l'annexe 4.1. L'activation de cette énergie permet de nouvelles fonctionnalités dans les pièces, que Jule et Sarh sont activement en train d'étudier.
 
-De plus, cette énergie se transmet par les couloirs si les 2 pièces de sortie de ce-dit couloir sont toutes les 2 réceptives. 
+De plus, cette énergie se transmet par les couloirs si les 2 pièces de sortie de ce-dit couloir sont toutes les 2 réceptives.
 
 Voilà, je crois que j'ai tout résumer...
 
@@ -202,7 +202,7 @@ Hypothèse à tester / par : Miyo
 
 Hypothèses validées / par Miyo - Rem
 
-\- certaines pièces réagissent à l'électricité et d'autres non (note : se référer à l'annexe 4.1) 
+\- certaines pièces réagissent à l'électricité et d'autres non (note : se référer à l'annexe 4.1)
 
 \- l'électricité peut se transmettre de pièce en pièce par les couloirs (note : seulement avec les pièces compatibles)
 
