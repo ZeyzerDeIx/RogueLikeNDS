@@ -1,5 +1,7 @@
 #pragma once
 
+#include "NDSMath.h"
+
 // All of those are in pixel
 constexpr int SCREEN_SIZE_W = 256;
 constexpr int SCREEN_SIZE_H = 192;
@@ -165,6 +167,7 @@ namespace GAME_MAP
 	constexpr int CHUNK_SIZE = 6;
 	constexpr int CHUNKS_W = (SIZE_W / CHUNK_SIZE) + 2;
 	constexpr int CHUNKS_H = (SIZE_H / CHUNK_SIZE) + 2;
+	constexpr Vector2i CENTER_OFFSET{SIZE_W/2,SIZE_H/2};
 }
 
 #define PALETTE_SIZE 16
