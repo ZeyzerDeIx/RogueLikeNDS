@@ -108,11 +108,37 @@ Rare : Noire, Blanche
 
 
 
-\- pattern : en traçant un pattern au sol que le personnage parcourt, il peut révéler des gravures sur le mur ; ces gravures lui donnent des nouvelles informations sur le lore
+\- pattern : en traçant un pattern au sol que le personnage parcourt, il peut révéler plusieurs types de choses
+
+typologies de patterns :
+
+une pour les portes à débloquer
+
+une pour les items à récuperer
+
+une pour les gravures à révéler
+
+ça grille l’électricité, obliger de la remettre manuellement
+
+quand tu fais un pattern, tu débloques l’utilisation spécifique de ce pattern, faut que t’en refasses un pour débloquer un de ses autres usages
+
+tu peux avoir qu’un seul type de pattern dans une run ; si tu fais un pattern porte dans une pièce, puis un autre dans une autre pièce, ça efface le premier qui a été fait
+
+avoir quand même de légères variations de chaque patterns en fonction des salles, et ça aussi ça veut dire quelque chose
+
+certains patterns coûtent plus de pas que d’autres
+
+un pattern secret à découvrir pour la fin ?
 
 
 
-\- les puzzles : représentés par des sillons au sol, avec des emplacements circulaires et des boules à placer dedans ; les sillons sont reliés aux différents éléments déblocables par le puzzle ; il y a plusieurs fins possibles, et chacune nécessite une quantité différente d'énergie ; selon les placements des boules dans les sillons, ça fournit une quantité d'énergie différentes, la joueuse doit placer les boules dans les bons emplacements pour mettre la bonne quantité d'énergie pour débloquer la solution ; chaque puzzle a plusieurs solutions, et selon la solution, elle libère un item ou un tunnel coincé derrière une porte ou dans une boîte verrouillée
+
+
+
+
+~~- les puzzles : représentés par des sillons au sol, avec des emplacements circulaires et des boules à placer dedans ; les sillons sont reliés aux différents éléments déblocables par le puzzle ; il y a plusieurs fins possibles, et chacune nécessite une quantité différente d'énergie ; selon les placements des boules dans les sillons, ça fournit une quantité d'énergie différentes, la joueuse doit placer les boules dans les bons emplacements pour mettre la bonne quantité d'énergie pour débloquer la solution ; chaque puzzle a plusieurs solutions, et selon la solution, elle libère un item ou un tunnel coincé derrière une porte ou dans une boîte verrouillée~~
+
+\-> supprimer les puzzles, et tout remplacer par des patterns pour éviter un côté trop fouilli, garder plus de cohérence
 
 
 
@@ -127,6 +153,10 @@ Rare : Noire, Blanche
 
 
 * la variante du spawn par lequel commence la partie dépend de la configuration choisit par la joueuse au début de la boucle
+
+
+
+* proposition : des fois c'est un schéma montrant les pièces de sorties qui peut être caché derrière un bloc
 
 
 

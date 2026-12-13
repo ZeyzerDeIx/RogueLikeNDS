@@ -1,84 +1,1 @@
-# GD Doc
-
-
-
-
-
-#### **Sommaire :**
-
-##### 
-
-##### 1.Vision et concept
-
-* ###### Pitch
-* ###### Genre
-* ###### DA
-
-
-
-
-
-##### 2\. Systèmes de jeu
-
-* ###### 3cs
-
-&#x09;- Character
-
-&#x09;- Camera
-
-&#x09;- Contrôles
-
-* ###### Environnement
-
-&#x09;- Fonctionnement général du labyrinthe
-
-&#x09;- Variantes
-
-&#x09;- Pièces spéciales
-
-&#x09;- LOD
-
-* ###### Mécaniques
-
-&#x09;- Leviers
-
-&#x09;- Gravures et écrits
-
-&#x09;- Electricité 
-
-&#x09;- Puzzles
-
-&#x09;- Consommables
-
-* ###### Boucle de jeu
-
-
-
-
-
-##### 3\. Narratif
-
-* ###### Histoire principale
-
-&#x09;- La civilisation antique : notre ancienne vie
-
-&#x09;- L'enfermement dans le labyrinthe et la perte de conscience
-
-&#x09;- Le déclin de l'entité et notre réveil
-
-* ###### Personnages
-
-&#x09;- Scientifiques
-
-&#x09;- Entité maléfique
-
-&#x09;- Nos proches dans notre ancienne vie
-
-
-
-
-
-(questions : où placer : - les configurations hautes et basses ? controles, éléctricité / le nombre de pas qui baisse, character, environnement, mécaniques ?
-
-
-
+# GD Doc#### **Sommaire :**##### ##### 1.Vision et concept* ###### Pitch* ###### Genre* ###### DA##### 2\. Systèmes de jeu* ###### 3cs&#x09;- Character&#x09;- Camera&#x09;- Contrôles* ###### Environnement&#x09;- Fonctionnement général du labyrinthe&#x09;- Variantes&#x09;- Pièces spéciales&#x09;- LOD* ###### Mécaniques&#x09;- Leviers&#x09;- Pas&#x09;- configuration des écrans&#x09;- Gravures et écrits&#x09;- Electricité&#x09;- Puzzles&#x09;- Consommables* ###### Boucle de jeu##### 3\. Narratif* ###### Histoire principale&#x09;- La civilisation antique : notre ancienne vie&#x09;- L'enfermement dans le labyrinthe et la perte de conscience&#x09;- Le déclin de l'entité et notre réveil* ###### Personnages&#x09;- Scientifiques&#x09;- Entité maléfique&#x09;- Nos proches dans notre ancienne vie#### **Vision et concept :**##### ##### Pitch :xyz##### Genre :xyz##### Direction artistique :xyz#### **Systèmes de jeu :**##### ##### 3c's :Character : Le.a joueur.euse incarne une créature humanoïde anonyme, ancien être humain dans lequel fut scellée une divinité. Il se déplace sur les axes x et y, et peut coCamera :Contrôle : déplacement avec la croix directionnelle, interaction avec A, changement de configuration avec le bouton select##### Environnement :Fonctionnement général du labyrinthe : Le.a joueur.euse appaVariantes : certaines pièces du labyrinthe ont une variante : une version alternative de la pièce, mais dont les couloirs ne mènent pas aux mêmes salles et avec d'autres contenus.Pièces spéciales : 4 pièces ont des conditions d'apparitions spécialesPièce jaune :LOD :##### Mécaniques :Pas : le.a joueur.euse a une jauge de pas invisible ; quand elle est vide, l'avatar s'évanouit et ré-apparaît dans le spawn. Il reparcourt alors le labyrinthe, pouvant donc changer la disposition des pièces. Des consommables peuvent remplir ou vider la jauge. Elle n'apparaît pas à l'écran, mais le.a joueur.euse a un feedback visuel l'informant de la progression de la jauge.Levier : présent dans les pièces ayant des variantes, le levier permet de passer d'une variante à une autre.Configuration des écrans : Au début d'une boucle, puis à n'importe quel moment en appuyant sur le bouton select, le.a joueur.euse peut changer lGravures et écrits :Electricité :Puzzles :Pattern : quand une pièce est électrisée, le.a joueur.euse peut tracer un pattern sur l'écran tactile que l'avatar va parcourir en marchant. Si le pattern est fait dans la salle correspondante, cela fait apparaître des gravuresConsommables : dans les salles, le.a joueur.euse peut trouver 3 types de ressources consommables :&#x20;  - les aliments : donnent des pas&#x20;  - le poison : semblent être des aliments, mais font en réalité perdre des pas&#x20;  - la batterie : permet d'activer une électricité
